@@ -889,7 +889,7 @@ const plugin = {
   manifest: {
     id: "notible.schemas",
     name: "Schemas",
-    version: "0.2.2",
+    version: "0.2.3",
     apiVersion: "1.25",
     permissions: ["data.read", "data.write", "workspace.ui"],
   },
@@ -904,8 +904,8 @@ const plugin = {
     // No object.updated listener, so our own update can't loop.
     context.events.on("object.created", ({ id }) => { void schemas.applyTo(id); });
     context.events.on("workspace.changed", () => schemas.scanSoon());
-    context.views.register({ id: "schemas", title: "Schemas", nav: true, navIcon: "file-text", mount: ({ container }) => mountConfigurator(context, schemas, container) });
-    context.views.registerObjectTab({ id: "schemas", label: "Schemas", objectTypes: CONTAINER_TYPES, order: 80, mount: (container, tab) => mountContainerTab(context, schemas, container, tab.objectId) });
+    context.views.register({ id: "schemas", title: "Schemas", nav: true, navIcon: "braces", mount: ({ container }) => mountConfigurator(context, schemas, container) });
+    context.views.registerObjectTab({ id: "schemas", label: "Schemas", objectTypes: CONTAINER_TYPES, order: 80, placement: "actions", mount: (container, tab) => mountContainerTab(context, schemas, container, tab.objectId) });
     // Views, settings and commands share one id namespace in the host: "schemas" is the view.
     context.settings.register({ id: "settings-link", title: schemas.t("Schemas"), mount: ({ container }) => mountSettingsLink(context, schemas, container) });
     context.commands.register({

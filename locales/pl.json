@@ -1,5 +1,6 @@
 {
   "strings": {
+    "Saved recipes for kinds of items: a title pattern with dates and a running number, default properties and tags. Build one once and attach it to any number of projects, each with its own counter.": "Zapisz wzór tytułu z datą i kolejnym numerem oraz domyślne właściwości i tagi. Użyj tego samego schematu w wielu projektach. Każdy projekt ma własny licznik.",
     "This schema no longer exists.": "Ten schemat już nie istnieje.",
     "New {name}": "Nowy: {name}",
     "Creates a {type} from the schema \"{name}\".": "Tworzy {type} ze schematu „{name}”.",
